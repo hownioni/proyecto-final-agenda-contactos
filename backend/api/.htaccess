@@ -1,0 +1,6 @@
+# Algunos servidores Apache no pasan el encabezado Authorization a PHP.
+RewriteEngine On
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+Options -Indexes
