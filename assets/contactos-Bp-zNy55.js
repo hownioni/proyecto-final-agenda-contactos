@@ -1,0 +1,1 @@
+import{a as e}from"./index-CLLnEdw3.js";var t=()=>e(`contactos/listar.php`),n=t=>e(`contactos/detalle.php?id=${encodeURIComponent(t)}`),r=t=>e(`contactos/crear.php`,{metodo:`POST`,cuerpo:t}),i=t=>e(`contactos/actualizar.php`,{metodo:`POST`,cuerpo:t}),a=t=>e(`contactos/eliminar.php`,{metodo:`POST`,cuerpo:{id:Number(t)}});export{n as a,t as i,r as n,a as r,i as t};
