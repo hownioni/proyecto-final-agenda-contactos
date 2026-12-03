@@ -23,7 +23,7 @@ Proyecto final de Programación Web: agenda de contactos con un Front-End desaco
 
 ## Enlaces
 
-- Front-End: _por publicar_
+- Front-End: https://hownioni.github.io/proyecto-final-agenda-contactos/
 - Back-End (API): https://peweb.alwaysdata.net/api
 
 ## Ejecución local
@@ -43,3 +43,8 @@ npm run dev
 ```
 
 La URL del API se lee de `frontend/public/config.json` (`API_URL`), sin recompilar.
+
+## Publicación
+
+- **Front-End:** cada push a `main` que cambie `frontend/` ejecuta el flujo `.github/workflows/pages.yml`, que compila con Vite y publica `frontend/dist` en la rama `gh-pages`. Para conectar el sitio publicado a otro API basta con editar `config.json` en la rama `gh-pages`.
+- **Back-End:** AlwaysData (PHP y MariaDB). La carpeta `backend/api` se sube a `~/www/api` y las credenciales de la base de datos viven solo en el servidor (`api/config/credenciales.php`).
